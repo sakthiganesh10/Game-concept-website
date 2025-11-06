@@ -1,0 +1,2214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ html,body{
+    overflow-x: hidden;
+}
+
+.bb {
+  font-family: "Poppins", sans-serif;
+  background: #f2f2f2;
+  color: #222;
+  /* overflow: hidden; */
+}
+
+/* --- INTRO SCREEN --- */
+#intro {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  /* background: #ff0000d9; */
+  background: linear-gradient(to right, black 0%, #000000 20%, #7b0000 60%, #ff0000 100%);
+  display: flex;
+  /* flex-direction: column; */
+  align-items: center;
+  justify-content: center;
+  overflow:hidden;
+  /* color: white;
+  /* z-index: 9999; */
+  animation: fadeOut 1s ease forwards;
+  animation-delay: 4s; /*4 seconds delay before fade */
+}
+
+.logo {
+  width: 180px;
+  height: 150px;
+  filter: drop-shadow(0 0 1px rgb(248, 248, 248));
+  animation: zoomFullScreen 4s ease-in-out forwards;
+}
+
+/* .intro-text {
+  font-size: 1.5rem;
+  margin-top: 20px;
+  animation: fadeInText 3s ease;
+} */
+
+/* --- MAIN CONTENT --- */
+.bg-main{
+  display: none;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+/* .show {
+  display: block;
+  opacity: 1;
+} */
+
+/* --- ANIMATIONS --- */
+@keyframes zoomFullScreen {
+  0% { transform: scale(0); opacity: 0; }
+  20% { transform: scale(1); opacity: 1; }
+   60% { transform: scale(8); opacity: 1;}
+    /* 80% { transform: scale(1.1);} */
+     100% { transform: scale(10); opacity: 0; }
+}
+
+/* @keyframes fadeInText {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+} */
+
+@keyframes fadeOut {
+  to { opacity: 0; visibility: hidden; }
+}
+
+/* after the animation */
+/* html body{
+    overflow-x:hidden;
+} */
+
+.nav{
+    width: 100vw;
+    height: 8vh;
+    background-color: rgba(104, 101, 101, 0.228);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 1000;
+}
+.nav .ps{
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    left: 5%;
+    top: 10%;
+    filter: drop-shadow(5px 5px 20px white);
+}
+.nav a{
+    position: relative;
+    text-decoration: none;
+    color: white;
+    padding: 0 35px;
+    left: 7% ;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: small;
+   
+    
+
+}
+.nav a.log{
+  position: relative;
+  left: 15%;
+  
+}
+.nav a.Sign{
+  position: relative;
+  left: 15%;
+  
+}
+.nav a::before{
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    width: 0%;
+    height: 3.5px;
+    border-radius: 50px;
+    background-color: rgb(255, 255, 255);
+    transition: all ,1s;
+   
+
+}
+.nav a:hover{
+    color: rgb(9, 0, 0);
+}
+.nav a:hover::before{
+    width: 50%;
+    color: azure;
+}
+.sp{
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to right, black 0%, #000000 20%, #7b0000 60%, #ff0000 100%);
+    position: relative;
+    top:0%;
+}
+.sp img{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    background-position: 20%;
+}
+
+    .sidesquare{
+        position:absolute;
+        top: 22%;
+        left:-10%;
+        width:1500px;
+        height:1100px;
+        background:rgb(252, 252, 253);
+        transform: skewX(70deg);
+        z-index: 40;
+    }
+.secondslide{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to right, black 0%, #000000 20%, #7b0000 60%, #ff0000 100%);
+    
+}
+
+.words h1.date{
+    position: absolute;
+    top: 40.2%;
+    color: rgba(255, 255, 255, 0.845);
+    z-index: 401;
+    left: 12%;
+    text-shadow:0 0 20px black,0 0 40px black ;
+    font-weight: 600;
+    font-size: small;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+    .words h1.sm{
+        position: absolute;
+        top: 42.5%;
+        color: rgb(255, 253, 253);
+        z-index: 400;
+        left: 12%;
+        text-shadow:5px 5px 20px black;
+        font-weight: 600;
+        font-size:xx-large;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    }
+    .words .redbox{
+        position: absolute;
+        top: 50.5%;
+        left: 12%;
+        width:75px;
+        height: 25px;
+        background: #fcfbfb23;
+        border: 3px solid #ff0000d9;
+        border-radius: 1px;
+        z-index: 404;
+        Display: flex;
+        justify-content: center;
+        transform: scale(1.0);
+    }
+    .words .redbox a{
+        position: absolute;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        left: 15%;
+        top: 25%;
+        font-size: 0.6rem;
+        text-decoration: none;
+        color: black;
+        
+    }
+.words h2.the{
+    position: absolute;
+    top: 60%;
+    color: rgb(5, 5, 5);
+    z-index: 406;
+    left: 12%;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-large;
+    font-weight: 800;
+}
+.words h2.ww{
+    position: absolute;
+    color: rgb(5, 5, 5);
+    z-index: 408;
+    top: 64%;
+    left: 12%;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-large;
+    font-weight: 800;
+  
+}
+.words h3{
+    position: absolute;
+    top: 71.5%;
+    color: black;
+    z-index: 406;
+    left: 12.5%;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: xx-small;
+    font-weight: 600;
+}
+.words h3.ov::before{
+    content: "";
+    position: absolute;
+    width: 55px;
+    border-radius: 3px;
+    height: 3px;
+    bottom: -8px;
+    left: 0%;
+    background: rgba(255, 0, 0, 0.162);
+    transition: 1s;
+}
+.words h3.ov:hover::before{
+    background: rgb(243, 41, 5);
+    width: 59px; 
+
+}
+.words h3.ff::before{
+    content: "";
+    position: absolute;
+    width: 54px;
+    border-radius: 3px;
+    height: 3px;
+    bottom: -8px;
+    left: 0%;
+    background: rgba(255, 0, 0, 0.221);
+    transition: 1s;
+}
+.words h3.ff:hover::before{
+    background: rgb(243, 21, 5);
+    width: 59px; 
+    transition: 1s;
+    left: -4%;
+}
+.words h3.ff{
+    position: absolute;
+    top: 71.5%;
+    color: black;
+    left: 18%;
+}
+.words pre{
+    position: absolute;
+    z-index: 407;
+    top: 78%;
+    left: 8.5%;
+    font-size:xx-small;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 400;
+}
+.words .games{
+    position: absolute;
+    z-index: 408;
+    top: 121.5%;
+    left: 8.5%;
+    font-size:xx-small;
+    font-weight: 600;
+
+}
+.words .games span{
+    font-size: xx-small;
+    font-weight: 100;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+.words img{
+    position: absolute;
+    top: 121%;
+    left: 39%;
+    width: 50px;
+    height: 50px;
+    z-index: 600;
+}
+.words .rp{
+    position: absolute;
+    top: 121.5%;
+    left: 40%;
+    z-index: 601;
+    font-size:xx-small;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.words a.twitter{
+    position: absolute;
+    top: 71.5%;
+    left: 35.5%;
+    z-index: 409;
+    text-decoration: none;
+    color:rgba(0, 0, 0, 0.53) ;
+}
+.words a.facebook{
+    position: absolute;
+    top: 71.5%;
+    left: 37.5%;
+    z-index: 409;
+    text-decoration: none;
+    color:rgba(0, 0, 0, 0.53) ;
+}
+.words a.instagram{
+    position: absolute;
+    top: 71.5%;
+    left: 39.5%;
+    z-index: 409;
+    text-decoration: none;
+    color:rgba(0, 0, 0, 0.53) ;
+}
+.words a.youtube{
+    position: absolute;
+    top: 71.5%;
+    left: 41.5%;
+    z-index: 409;
+    text-decoration: none;
+    color:rgba(0, 0, 0, 0.53);
+}
+.words a.share{
+    position: absolute;
+    top: 71.5%;
+    left: 43.5%;
+    z-index: 410;
+    text-decoration: none;
+    color:rgba(0, 0, 0, 0.53) ;
+}
+.box{
+    position:absolute;
+    width:350px;
+    height: 400px;
+    background: url(sp3.jpeg);
+    /* background: url(spiderman\ 2.jpg); */
+    background-position: 40%;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    top: 60%;
+    left: 65%;
+    z-index: 500;
+    box-shadow: 5px 5px 40px;
+}
+.box img{
+    position: absolute;
+    z-index: 309;
+    width: 300px;
+    height: 700px;
+    top: -75%;
+    left: 40%;
+}
+.box2{
+    position:absolute;
+    width:130px;
+    height: 40px;
+    background: hsl(47, 98%, 49%);
+    top: 132%;
+    left: 69%;
+    z-index: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 2px 10px hsl(47, 98%, 49%); 
+    
+}
+.box2:hover{
+    transform: scale(1.02);
+    background: #333332;
+    box-shadow: 5px 5px 10px #333332;
+    color: white;
+
+}
+.box2:hover a{
+    color: white;
+
+}
+.box2 a{
+    position: absolute;
+    font-size: xx-small;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    color: black;
+
+}
+.box3{
+    position:absolute;
+    width:130px;
+    height: 40px;
+    background: #333332;
+    top: 132%;
+    left: 79.9%;
+    color: aliceblue;
+    z-index: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 5px 5px 10px #333332;
+}
+.box3 a{
+    position: absolute;
+    font-size: xx-small;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    color: white;
+
+}
+.box3:hover{
+    transform: scale(1.02);
+    background: hsl(47, 98%, 49%);
+    box-shadow: 0px 2px 10px hsl(47, 98%, 49%); 
+    color: white;
+
+}
+.box3:hover a{
+    color: rgb(6, 6, 6);
+}
+
+
+
+.words h2.web{
+    position: absolute;
+    top: 54%;
+    color: rgb(2, 2, 2);
+    z-index: 406;
+    left: 12%;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-large;
+    font-weight: 800;
+}
+.words h5{
+    position: absolute;
+    top:15%;
+    color: black;
+    z-index: 405;
+    left: 5%;
+    font-size:xx-small;
+    font-family:'Courier New', Courier, monospace;
+}
+.ce img{
+    position: absolute;
+    top: 143.5%;
+    left: 75%;
+    width: 20px;
+    height: 15px;
+    z-index: 450;
+}
+.ce h1::before{
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 2px;
+    bottom: 0px;
+    background: rgba(7, 7, 7, 0.781);
+    top: -20%;
+    left: 0%;
+    border: 10px black;
+
+}
+.ce h1::after{
+    content: "";
+    position: absolute;
+    width: 119px;
+    height: 2px;
+    bottom: -2px;
+    background: rgba(7, 7, 7, 0.781);
+    left: 0%;
+    border: 10px black;
+
+}
+
+.ce h1{
+    position: absolute;
+    top: 143.9%;
+    left: 77%;
+    color: black;
+    z-index: 451;
+    font-size:x-small;
+    font-weight: 600;
+}
+.ce h1:hover{
+    color: gold;
+}
+.middlepage{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to right, black 0%, #000000 20%, #7b0000 60%, #ff0000 100%);
+  
+}
+.med h1{
+    position: absolute;
+    top: 142%;
+    left: 7.5%;
+    z-index: 457;
+    color: rgba(255, 253, 253, 0.881);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:2.9rem;
+    font-weight: 200;
+    text-shadow: 0px 5px 10px rgb(129, 127, 127);
+
+}
+.med h1::before{
+    content: "";
+    position:absolute;
+    width: 0px;
+    left: 0%;
+    height: 3px;
+    bottom: -10px;
+    background: gold;
+    transition: 1s;
+}
+.med h1:hover::before{
+    width:100%;
+
+}
+.med a.al{
+    position: absolute;
+    color:  rgb(227, 213, 213);
+    top: 160.5%;
+    /* left: 50.5%; */
+    left: 35%;
+    z-index: 558;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:1rem;
+    text-decoration: none;
+    
+}
+
+.med a.al::before{
+    content: "";
+    display: none;
+    position: absolute;
+    width: 0px;
+    top: -17.5px;
+    left: -59%;
+    height: 50px;
+    background: #f3f1f11f;
+
+    
+    
+
+}
+.med a.al:hover::before{
+    display:block;
+    width: 50px;
+    height: 50px;
+    border:2px solid rgba(255, 8, 0, 0.386);
+    right: 30%;
+    
+}
+.med a.sc{
+    position: absolute;
+    color:  rgb(227, 213, 213);
+    top: 160.5%;
+    /* left: 57%; */
+    left: 45%;
+    z-index: 558;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:1rem;
+    text-decoration: none;
+    
+}
+.med a.sc::before{
+    content: "";
+    display: none;
+    position: absolute;
+    width: 0px;
+    top: -10.5px;
+    left: -7%;
+    height: 50px;
+    background: #f3f1f11f;
+
+}
+.med a.sc:hover::before{
+    display:block;
+    width: 108%;
+    height: 40px;
+    border:2px solid rgba(255, 13, 0, 0.386);
+    right: 30%;
+    
+}
+.med a.vd{
+    position: absolute;
+    color: rgb(227, 213, 213);
+    top: 160.5%;
+    /* left: 69%; */
+    left: 60%;
+    z-index: 558;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:1rem;
+    text-decoration: none;
+    
+}
+.med a.vd::before{
+    content: "";
+    display: none;
+    position: absolute;
+    width: 0px;
+    top: -10.5px;
+    left: -25.5%;
+    height: 50px;
+    background: #f3f1f11f;
+
+}
+.med a.vd:hover::before{
+    display:block;
+    width: 58px;
+    height: 40px;
+    border:2px solid rgba(255, 30, 0, 0.386);
+    right: 30%;
+    
+}
+.carousel{
+    position: absolute;
+    width: 100%;
+    overflow-x: auto;
+    z-index: 467;
+    top: 167.5%;
+    gap: 1em;
+    display: flex;
+    scroll-behavior:smooth;
+     box-shadow: 10px 10px 20px black;
+     background: transparent;
+
+
+}
+.carousel .card{
+    flex: 0 0 37em;
+    color: gold;
+    height: 25em;
+    background-color: #333332;
+    padding: 1em;
+    text-align: center;
+    align-content: center;
+    box-shadow: 10px 10px 20px black;
+    border-radius: 10px;
+
+
+}
+.carousel #one:hover{
+    transform: scale(1.01);
+    
+}
+.carousel #three:hover{
+    transform: scale(1.01);
+    
+}
+.carousel #four:hover{
+    transform: scale(1.01);
+    
+}
+.carousel #five:hover{
+    transform: scale(1.01);
+    
+}
+.carousel #six:hover{
+    transform: scale(1.01);
+    
+}
+.carousel #seven:hover{
+    transform: scale(1.01);
+    
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+.carousel::scroll-button(right){
+    content: "→";
+    position: absolute;
+    z-index: 480;
+    top: 197.5%;
+    background-color: rgba(81, 82, 81, 0);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1rem; 
+     /* 3rem kudha podalam perusa venum na */
+     color: white;
+     height: 60px;
+     width: 60px;
+     border-radius: 50%;
+     padding-bottom: .1rem;
+     cursor: pointer;
+     }
+
+.carousel::scroll-button(left){
+    content: "←";
+    position: absolute;
+    z-index: 480;
+    top:197.5%;
+    left: 95.5%;
+    background-color: rgba(81, 82, 81, 0);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1rem; 
+     /* 3rem kudha podalam perusa venum na */
+     color: white;
+     height: 60px;
+     width: 60px;
+     border-radius: 50%;
+     padding-bottom: .1rem;
+     cursor: pointer;
+     
+}
+.carousel::scroll-button(right):disabled, .carousel::scroll-button(left):disabled{
+    opacity: 0.5;
+    cursor: auto;
+}
+.carousel #one{
+    background: url(ssp4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.carousel #two{
+    background:rgb(48, 48, 48);
+    
+    
+
+}
+.carousel #two iframe{
+    position: absolute;
+    width:597.5px;
+    height: 400px;
+    left: 48%;
+    top: 0%;
+}
+/* .carousel #two video{
+    object-fit: contain;
+    overflow-clip-margin:content-box;
+    overflow: clip;
+    width: ;
+} */
+
+.carousel #three{
+    background: url(ssp5.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.carousel #four{
+    background:url(ssp1.jpg);
+     background-repeat: no-repeat;
+    background-size: cover;
+}
+.carousel #five{
+    background:url(ssp2.jpg);
+     background-repeat: no-repeat;
+    background-size: cover;
+}
+.carousel #six{
+    background:url(ssp6.jpg);
+     background-repeat: no-repeat;
+    background-size: cover;
+}
+.carousel #seven{
+    background:url(ssp3.jpg);
+     background-repeat: no-repeat;
+    background-size: cover;
+}
+.Lsp h5{
+    position: absolute;
+    color: gold;
+    z-index: 498;
+    top: 250%;
+    left: 10%;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 0.8rem;
+    /* font-weight: bolder; */
+   
+
+}
+.Lsp h1{
+    position: absolute;
+    color: rgb(248, 248, 245);
+    z-index: 498;
+    top: 252%;
+    left: 10%;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2.5rem;
+
+}
+.Lsp h1::before{
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 4px;
+    background: gold;
+    border-radius: 10px;
+    bottom:-7px;
+    transition: 1s;
+}
+.Lsp h1:hover::before{
+    width: 100%;
+}
+ .thirdpage{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to right, black 0%, #000000 20%, #7b0000 60%, #ff0000 100%);
+     
+ }
+ .tpbox .b1{
+    position: absolute;
+    z-index: 508;
+    top: 265%;
+    left: 10%;
+    width: 550px;
+    height: 450px;
+    background: url(venomspidy.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: 10px 10px 20px black;
+    animation: appear linear;
+    animation-timeline:view();
+    animation-range: entry 0 cover 40%;
+ }
+ .tpbox .b1 pre{
+    position: absolute;
+    left: 5%;
+    color: white;
+    font-family:monospace;
+    font-weight: 400;
+    top: 70%;
+    font-size: xx-large;
+    word-spacing: -5px;
+    line-height: 1;
+    text-shadow: 0 0 20px rgb(78, 81, 81), 0 0 40px rgb(117, 120, 120);
+
+
+ }
+ .tpbox .b1 pre h1{
+    position: absolute;
+    color: rgb(255, 208, 0);
+    font-size:0.6rem;
+    top: 65%;
+    left: 4%;
+    font-family: monospace;
+
+ }
+ .tpbox .b1 pre span{
+    position: absolute;
+    color: white;
+    letter-spacing: 1px;
+    left: 75%;
+   
+
+ }
+ @keyframes appear{
+    from{
+        opacity: 0;
+        /* scale:0.5; its just a scaling */
+        transform: translateX(-100px);
+        /* clip-path:inset(100% 100% 0 0); this animation looks like a grow when scrolling */
+    }
+    to{
+        opacity: 1;
+        /* scale:1; */
+        transform:translateX(0px)
+        /* clip-path:inset(0 0 0 0); */
+    }
+ }
+.tpbox .b2{
+    position: absolute;
+    z-index: 508;
+    top: 265%;
+    left: 55%;
+    width: 450px;
+    height: 215px;
+    background:url(sppsaved.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: 10px 10px 20px black;
+    animation: appeal linear;
+    animation-timeline:view();
+    animation-range: entry 0 cover 40%;
+}
+.tpbox .b2 pre{
+    position: absolute;
+    left: 5%;
+    color: white;
+    font-family:monospace;
+    font-weight: 400;
+    top: 65%;
+    font-size: x-large;
+    word-spacing: -5px;
+    line-height: 1;
+    text-shadow: 0 0 20px silver, 0 0 40px silver;
+
+
+ }
+ .tpbox .b2 pre h1{
+    position: absolute;
+    color: rgb(255, 208, 0);
+    font-size:0.6rem;
+    top: 60%;
+    left: 2%;
+    font-family: monospace;
+
+ }
+ .tpbox .b2 pre span{
+    position: absolute;
+    color: white;
+    letter-spacing: 1px;
+    left: 125%;
+   
+
+ }
+
+
+@keyframes appeal{
+    from{
+        opacity: 0;
+        /* scale:0.5; its just a scaling */
+        transform: translateX(100px);
+        /* clip-path:inset(100% 100% 0 0); this animation looks like a grow when scrolling */
+    }
+    to{
+        opacity: 1;
+        /* scale:1; */
+        transform:translateX(0px)
+        /* clip-path:inset(0 0 0 0); */
+    }
+}
+.tpbox .b3{
+    position: absolute;
+    z-index: 508;
+    top: 304.5%;
+    left: 55%;
+    width: 450px;
+    height: 215px;
+    /* background: rgba(244, 241, 241, 0.95); */
+    background: url(scs.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    box-shadow: 10px 10px 20px black;
+    animation: appeals linear;
+    animation-timeline:view();
+    animation-range: entry 0 cover 40%;
+}
+.tpbox .b3 pre{
+    position: absolute;
+    left: 5%;
+    color: rgb(254, 253, 253);
+    font-family:monospace;
+    font-weight: 400;
+    top: 65%;
+    font-size: x-large;
+    word-spacing: -5px;
+    line-height: 1;
+    text-shadow:0 0 20px #7f8585, 0 0 40px #4b4f51;
+
+
+ }
+ .tpbox .b3 pre h1{
+    position: absolute;
+    color: rgb(255, 208, 0);
+    font-size:0.6rem;
+    top: 60%;
+    left: 2%;
+    font-family: monospace;
+
+ }
+ .tpbox .b3 pre span{
+    position: absolute;
+    color: white;
+    letter-spacing: 1px;
+    left: 125%;
+   
+
+ }
+
+@keyframes appeals{
+    from{
+        opacity: 0;
+        /* scale:0.5; its just a scaling */
+        transform: translateX(100px);
+        /* clip-path:inset(100% 100% 0 0); this animation looks like a grow when scrolling */
+    }
+    to{
+        opacity: 1;
+        /* scale:1; */
+        transform:translateX(0px)
+        /* clip-path:inset(0 0 0 0); */
+    }
+}
+.more{
+    position: absolute;
+    width: 150px;
+    height: 50px;
+    top: 350%;
+    left: 45%;
+    background:rgba(250, 209, 2, 0.799);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2px;
+    box-shadow: 5px 5px 10px black ;
+    
+
+}
+.more a{
+    position: absolute;
+    color:rgb(8, 7, 0);
+    top: 42.5%;
+    left: 22.5%;
+    font-size:x-small;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+    
+
+    
+
+    
+}
+.downsquare{
+    position:absolute;
+        top: 360%;
+        left:72.5%;
+        width:796px;
+        height:832px;
+        background:rgb(255, 255, 254);
+        transform: skewX(140deg);
+        /* z-index: 400; */
+        z-index: 530;
+        /* transform: rotate(160deg); */
+        
+}
+.fourthpage{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to right, black 0%, #000000 20%, #7b0000 60%, #ff0000 100%);
+}
+.fifthpage{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: white;
+}
+.fd h5{
+    position: absolute;
+    top: 380%;
+    left: 10%;
+    z-index: 505;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: goldenrod;
+    font-size: x-small;
+    font-weight: 600;
+}
+.fd h1{
+    position: absolute;
+    top: 381.9%;
+    left: 9.9%;
+    z-index: 505;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:white;
+    font-size: 2rem;
+}
+.fd h1::before{
+    content:"";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    border-radius: 5px;
+    bottom: -7px;
+    background: goldenrod;
+    transition: 1s;
+}
+.fd h1:hover::before{
+    width: 100%;
+
+}
+.cl h1{
+    position: absolute;
+    color: goldenrod;
+    top: 402.5%;
+    left: 10%;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.2rem;
+    font-weight: 501;
+
+}
+.circle1{
+    position: absolute;
+    top: 400%;
+    width: 50px;
+    height: 50px;
+    left: 30%;
+    background: url(c1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    box-shadow: 5px 5px 5px black;
+    z-index: 510;
+    border-radius: 50%;
+
+}
+.circle1:hover{
+     transform: scale(1.2);
+}
+.circle2{
+    position: absolute;
+    top: 400%;
+    width: 50px;
+    height: 50px;
+    left: 35%;
+    background: url(c2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    box-shadow: 5px 5px 5px black;
+    z-index: 510;
+    border-radius: 50%;
+
+}
+.circle2:hover{
+     transform: scale(1.2);
+}
+.circle3{
+    position: absolute;
+    top: 400%;
+    width: 50px;
+    height: 50px;
+    left: 40%;
+    background: url(c3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: 5%;
+    box-shadow: 5px 5px 5px black;
+    z-index: 510;
+    border-radius: 50%;
+
+}
+.circle3:hover{
+     transform: scale(1.2);
+}
+.circle4{
+    position: absolute;
+    top: 400%;
+    width: 50px;
+    height: 50px;
+    left: 45%;
+    background: url(c4.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: 7%;
+    box-shadow: 5px 5px 5px black;
+    z-index: 510;
+    border-radius: 50%;
+
+}
+.circle4:hover{
+     transform: scale(1.2);
+}
+.circle5{
+    position: absolute;
+    top: 400%;
+    width: 50px;
+    height: 50px;
+    left: 50%;
+    background: url(c5.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: 5%;
+    box-shadow: 5px 5px 5px black;
+    z-index: 540;
+    border-radius: 50%;
+
+}
+.circle5:hover{
+     transform: scale(1.2);
+}
+.circle6{
+    position: absolute;
+    top: 400%;
+    width: 50px;
+    height: 50px;
+    left: 55%;
+    background: url(c6.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: 5%;
+    box-shadow: 5px 5px 5px black;
+    z-index: 540;
+    border-radius: 50%;
+
+}
+.circle6:hover{
+     transform: scale(1.2);
+}
+.circle7{
+    position: absolute;
+    top: 400%;
+    width: 50px;
+    height: 50px;
+    left: 60%;
+    background: url(c7.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    box-shadow: 5px 5px 5px black;
+    z-index: 540;
+    border-radius: 50%;
+
+}
+.circle7:hover{
+     transform: scale(1.2);
+}
+.circle8{
+    position: absolute;
+    top: 400%;
+    width: 50px;
+    height: 50px;
+    left: 65%;
+    background: url(c8.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    box-shadow: 5px 5px 5px black;
+    z-index: 540;
+    border-radius: 50%;
+
+}
+.circle8:hover{
+     transform: scale(1.2);
+}
+.circle9{
+    position: absolute;
+    top: 400%;
+    width: 50px;
+    height: 50px;
+    left: 70%;
+    background: url(c9.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    box-shadow: 5px 5px 5px black;
+    z-index: 540;
+    border-radius: 50%;
+
+}
+.circle9:hover{
+     transform: scale(1.2);
+}
+.circle10{
+    position: absolute;
+    top: 400%;
+    width: 50px;
+    height: 50px;
+    left: 75%;
+    background: url(c10.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    box-shadow: 5px 5px 5px black;
+    z-index: 540;
+    border-radius: 50%;
+
+}
+.circle10:hover{
+     transform: scale(1.2);
+}
+.circle11{
+    position: absolute;
+    top: 400%;
+    width: 50px;
+    height: 50px;
+    left: 80%;
+    background: url(c11.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    box-shadow: 5px 5px 5px black;
+    z-index: 540;
+    border-radius: 50%;
+
+}
+.circle11:hover{
+     transform: scale(1.2);
+}
+.discussbox{
+    position: absolute;
+    width: 1000px;
+    height: 550px;
+    z-index: 540;
+    top: 415%;
+    left: 10%;
+    background: rgb(255, 255, 255);
+    box-shadow: 5px 5px 10px black;
+    display: flex;
+    align-content: space-between;
+}
+.discussbox .db1{
+    position: absolute;
+    width: 100%;
+    height: 15%;
+    top: 15.9%;
+    background: #9898957b;
+    box-shadow: 5px 5px 10px black;
+
+    
+}
+.discussbox .db1:hover{
+    opacity: 1.5;
+    background: #f7f7f9;
+}
+.discussbox .db1 h2{
+    position: absolute;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    top: 25%;
+    left: 2%;
+}
+.discussbox .db1 h5{
+    position: absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-small;
+    top: 55%;
+    left: 2%;
+    color: goldenrod;
+}
+.discussbox .db1 h5 span{
+    color:black;
+}
+.discussbox .db1 h3#n1{
+    position: absolute;
+    color: rgb(5, 5, 5);
+    left: 50%;
+    font-family:Arial, Helvetica, sans-serif;
+    top: 27%;
+    font-size:x-large;
+}
+.discussbox .db1 h3#v{
+    position: absolute;
+    top: 65%;
+    left: 50.5%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: gray;
+    font-weight: 400;
+    font-size: x-small;
+}
+.discussbox .db1 h3#n2{
+    position: absolute;
+    color: rgb(5, 5, 5);
+    left: 60%;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    top: 27%;
+    font-size:x-large;
+}
+.discussbox .db1 h3#c{
+    position: absolute;
+    top: 65%;
+    left: 58.5%;
+    font-family:Arial, Helvetica, sans-serif;
+    color: gray;
+    font-weight: 600;
+    font-size: x-small;
+}
+.discussbox .db1 .c1{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 80%;
+    top: 25%;
+    background: url(sq.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 50%;
+    z-index: 545;
+}
+.discussbox .db1 .c2{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 85%;
+    top: 25%;
+    background: url(ts.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y: 40%;
+    border-radius: 50%;
+    z-index: 545;
+}
+.discussbox .db1 .c3{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 90%;
+    top: 25%;
+    background: url(samu.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y:20% ;
+    border-radius: 50%;
+    z-index: 545;
+}
+.discussbox .db1 .c4{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 95%;
+    top: 25%;
+    background: rgb(40, 39, 39);
+    border-radius: 50%;
+    z-index: 545;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.discussbox .db1 .c4 h4{
+    position: absolute;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: xx-small;
+}
+.discussbox h1#wh{
+    position: absolute;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    color: #030303;
+    left: 5%;
+    top: 6.5%;
+    font-weight: 800;
+}
+.discussbox h1#wh:hover{
+    color: #989895;
+
+}
+.discussbox h1#llp{
+    position: absolute;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    color: #989895;
+    font-weight: 800 ;
+    left: 25%;
+    top: 6.5%;
+}
+.discussbox h1#llp:hover{
+    color: black;
+
+}
+.discussbox .button{
+    position: absolute;
+    width: 100px;
+    height: 40px;
+    background-color: rgb(252, 189, 30);
+    left: 85%;
+    top: 5%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1.5px;
+}
+.discussbox .button a{
+    position: absolute;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-small;
+    font-weight: 600;
+    text-decoration: none;
+    color: black;
+}
+.discussbox .button2{
+    position: absolute;
+    width: 190px;
+    height: 40px;
+    background-color: rgb(252, 189, 30);
+    left: 40%;
+    top: 85%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2px;
+}
+.discussbox .button2 a{
+    position: absolute;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: x-small;
+    font-weight: 600;
+    text-decoration: none;
+    color: black;
+}
+ 
+.discussbox .db2{
+    position: absolute;
+    width: 100%;
+    height: 15%;
+    top: 32%;
+    background: white;
+    box-shadow: 5px 5px 10px black;
+   
+    
+}
+.discussbox .db2:hover{
+    opacity: 1.5;
+    background:  #9898957b;
+}
+.discussbox .db2 h2{
+    position: absolute;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    top: 25%;
+    left: 2%;
+}
+.discussbox .db2 h5{
+    position: absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-small;
+    top: 55%;
+    left: 2%;
+    color: goldenrod;
+}
+.discussbox .db2 h3#n1{
+    position: absolute;
+    color: rgb(5, 5, 5);
+    left: 48.5%;
+    font-family:Arial, Helvetica, sans-serif;
+    top: 27%;
+    font-size:x-large;
+    opacity: 0.5;
+}
+.discussbox .db2 h3#v{
+    position: absolute;
+    top: 65%;
+    left: 50.5%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: gray;
+    font-weight: 400;
+    font-size: x-small;
+    opacity: 0.5;
+}
+.discussbox .db2 h3#n2{
+    position: absolute;
+    color: rgb(5, 5, 5);
+    left: 60%;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    top: 27%;
+    font-size:x-large;
+    opacity: 0.5;
+}
+.discussbox .db2 h3#c{
+    position: absolute;
+    top: 65%;
+    left: 58.5%;
+    font-family:Arial, Helvetica, sans-serif;
+    color: gray;
+    font-weight: 600;
+    font-size: x-small;
+    opacity: 0.5;
+}
+.discussbox .db2 h3#n1:hover,.discussbox .db2 h3#v:hover,.discussbox .db2 h3#n2:hover,.discussbox .db2 h3#c:hover{
+    opacity: 1.5;
+}
+.discussbox .db2 .c1{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 80%;
+    top: 25%;
+    background: url(tom\ cruise.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-y:0% ;
+    border-radius: 50%;
+    z-index: 545;
+}
+.discussbox .db2 .c2{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 85%;
+    top: 25%;
+    background: url(bruce.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 50%;
+    z-index: 545;
+}
+.discussbox .db2 .c3{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 90%;
+    top: 25%;
+    background: url(jackie.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 50%;
+    z-index: 545;
+}
+.discussbox .db2 .c4{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 95%;
+    top: 25%;
+    background: rgb(43, 42, 42);
+    border-radius: 50%;
+    z-index: 545;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.discussbox .db2 .c4 h4{
+    position: absolute;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: xx-small;
+}
+.discussbox .db3{
+    position: absolute;
+    width: 100%;
+    height: 15%;
+    top: 48%;
+    background: #9898957b;
+    box-shadow: 5px 5px 10px black;
+    
+}
+.discussbox .db3:hover{
+    opacity: 1.5;
+    background: #f7f7f9;
+}
+.discussbox .db3 h2{
+    position: absolute;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    top: 25%;
+    left: 2%;
+}
+.discussbox .db3 h5{
+    position: absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-small;
+    top: 55%;
+    left: 2%;
+    color: goldenrod;
+}
+.discussbox .db3 h3#n1{
+    position: absolute;
+    color: rgb(5, 5, 5);
+    left: 50%;
+    font-family:Arial, Helvetica, sans-serif;
+    top: 27%;
+    font-size:x-large;
+    opacity: 0.5;
+}
+.discussbox .db3 h3#v{
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: gray;
+    font-weight: 400;
+    font-size: x-small;
+    opacity: 0.5;
+}
+.discussbox .db3 h3#n2{
+    position: absolute;
+    color: rgb(5, 5, 5);
+    left: 60.5%;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    top: 27%;
+    font-size:x-large;
+    opacity: 0.5;
+}
+.discussbox .db3 h3#c{
+    position: absolute;
+    top: 65%;
+    left: 58.5%;
+    font-family:Arial, Helvetica, sans-serif;
+    color: gray;
+    font-weight: 600;
+    font-size: x-small;
+    opacity: 0.5;
+}
+.discussbox .db3 h3#n1:hover,.discussbox .db3 h3#v:hover,.discussbox .db3 h3#n2:hover,.discussbox .db3 h3#c:hover{
+    opacity: 1.5;
+}
+.discussbox .db4{
+    position: absolute;
+    width: 100%;
+    height: 15%;
+    top: 64%;
+    background:#fefcfc;
+    box-shadow: 5px 5px 10px black;
+    
+    
+}
+.discussbox .db4:hover, .discussbox .db4 h3#n1:hover,.discussbox .db4 h3#v:hover,.discussbox .db4 h3#n2:hover,.discussbox .db4 h3#c:hover{
+    opacity: 1.5;
+    opacity: 1.5;
+    background:#989895;
+}
+.discussbox .db4 h2{
+    position: absolute;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    top: 25%;
+    left: 2%;
+}
+.discussbox .db4 h5{
+    position: absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-small;
+    top: 55%;
+    left: 2%;
+    color: goldenrod;
+}
+.discussbox .db4 h3#n1{
+    position: absolute;
+    color: rgb(5, 5, 5);
+    left: 49%;
+    font-family:Arial, Helvetica, sans-serif;
+    top: 27%;
+    font-size:x-large;
+    opacity: 0.5;
+}
+.discussbox .db4 h3#v{
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: gray;
+    font-weight: 400;
+    font-size: x-small;
+    opacity: 0.5;
+}
+.discussbox .db4 h3#n2{
+    position: absolute;
+    color: rgb(5, 5, 5);
+    left: 60.5%;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    top: 27%;
+    font-size:x-large;
+    opacity: 0.5;
+}
+.discussbox .db4 h3#c{
+    position: absolute;
+    top: 65%;
+    left: 58.5%;
+    font-family:Arial, Helvetica, sans-serif;
+    color: gray;
+    font-weight: 600;
+    font-size: x-small;
+    opacity: 0.5;
+}
+.discussbox .db4 .c1{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    left: 80%;
+    top: 25%;
+    background: url(th.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    border-radius: 50%;
+    z-index: 545;
+}
+.rc h1{
+    position: absolute;
+    top: 520%;
+    z-index: 570;
+    color: black;
+    font-family:monospace;
+    font-size: 2.3rem;
+    word-spacing: -8px;
+    letter-spacing: -2px;
+
+    left: 40%;
+    display: flex;
+    justify-content: center;
+    
+
+}
+.rc h1::before{
+    content:"";
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    bottom: -7px;
+    background:goldenrod;
+    transition: 1s;
+}
+.rc h1:hover::before{
+    width: 100%;
+
+}
+.sixthpage{
+    position: relative;
+    width: 100vw;
+    height: 50vh;
+    background: white;
+}
+.bbox1{
+    position: absolute;
+    top: 540%;
+    left: 0.2%;
+    width: 250px;
+    height: 400px;
+    background: url(wukong.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    z-index: 578;
+    box-shadow: 5px 5px 5px rgb(56, 55, 55);
+    transition: 1s;
+}
+.bbox1:hover{
+    transform:scale(1.1)
+}
+.bbox2{
+    position: absolute;
+    top: 540%;
+    left: 20%;
+    width: 250px;
+    height: 400px;
+    background:url(gow.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    z-index: 578;
+    box-shadow: 5px 5px 5px rgb(56, 55, 55);
+    transition: 1s;
+    transform: scale(1.03);
+}
+.bbox2:hover{
+    transform:scale(1.1)
+}
+.bbox3{
+    position: absolute;
+    top: 540%;
+    left: 40.8%;
+    width: 250px;
+    height: 400px;
+    background: url(dg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    z-index: 578;
+    box-shadow: 5px 5px 5px rgb(56, 55, 55);
+    transition: 1s;
+    transform: scale(1.1);
+
+}
+.bbox3:hover{
+    transform:scale(1.3)
+}
+.bbox4{
+    position: absolute;
+    top: 540%;
+    left: 62%;
+    width: 250px;
+    height: 400px;
+    background: url(goy.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    z-index: 575;
+    box-shadow: 5px 5px 5px rgb(56, 55, 55);
+    transition:1s;
+    transform: scale(1.03);
+   
+}
+.bbox4:hover{
+    transform:scale(1.1)
+
+}
+.bbox5{
+    position: absolute;
+    top: 540%;
+    left: 81.2%;
+    width: 250px;
+    height: 400px;
+    background: url(los.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 574;
+    box-shadow: 5px 5px 5px rgb(56, 55, 55);
+    transition: 1s;
+
+    
+}
+.bbox5:hover{
+    transform:scale(1.1)
+}
+footer{
+    position: absolute;
+    width: 100vw;
+    height: 50vh;
+    background: #bcbcba68;
+    box-shadow: 1px 1px 20px rgb(11, 11, 11);
+    top:625%;
+}
+footer #fc{
+    position: absolute;
+    left: 12%;
+    top: 25%;
+    color: rgb(1, 1, 1);
+    font-family:monospace;
+    font-size: x-large;
+    font-weight: 800;
+
+}
+footer #fcom{
+    position: absolute;
+    left: 28%;
+    top: 25%;
+    color: rgb(1, 1, 1);
+    font-family: monospace;
+    font-size: x-large;
+    font-weight: 800;
+
+}
+footer #fg{
+    position: absolute;
+    left: 42%;
+    top: 25%;
+    color: rgb(1, 1, 1);
+    font-family: monospace;
+    font-size: x-large;
+    font-weight: 800;
+
+}
+footer #fs{
+    position: absolute;
+    left: 58%;
+    top: 25%;
+    color: rgb(1, 1, 1);
+    font-family:monospace;
+    font-size: x-large;
+    font-weight: 800;
+
+}
+footer a.c1{
+    position:absolute;
+    color:rgb(10, 10, 10);
+    text-decoration: none;
+    top: 40%;
+    left: 12%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: x-small;
+}
+footer a.c2{
+    position:absolute;
+    color:rgb(10, 10, 10);
+    text-decoration: none;
+    top: 45%;
+    left: 12%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: x-small;
+}
+footer a.c3{
+    position:absolute;
+    color:rgb(10, 10, 10);
+    text-decoration: none;
+    top: 50%;
+    left: 12%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: x-small;
+}
+footer a.f1{
+    position:absolute;
+    color:rgb(10, 10, 10);
+    text-decoration: none;
+    top: 40%;
+    left: 28%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: x-small;
+}
+footer a.f2{
+    position:absolute;
+    color:rgb(10, 10, 10);
+    text-decoration: none;
+    top: 45%;
+    left:28%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: x-small;
+}
+footer a.f3{
+    position:absolute;
+    color:rgb(10, 10, 10);
+    text-decoration: none;
+    top: 50%;
+    left: 28%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: x-small;
+}
+footer a.f4{
+    position:absolute;
+    color:rgb(10, 10, 10);
+    text-decoration: none;
+    top: 55%;
+    left: 28%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: x-small;
+}
+footer a.f5{
+    position:absolute;
+    color:rgb(10, 10, 10);
+    text-decoration: none;
+    top: 60%;
+    left: 28%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: x-small;
+}
+footer a.g1{
+    position:absolute;
+    color:rgb(10, 10, 10);
+    text-decoration: none;
+    top: 40%;
+    left: 42%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: x-small;
+}
+footer a.g2{
+    position:absolute;
+    color:rgb(10, 10, 10);
+    text-decoration: none;
+    top: 45%;
+    left:42%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: x-small;
+}
+footer a.g3{
+    position:absolute;
+    color:rgb(10, 10, 10);
+    text-decoration: none;
+    top: 50%;
+    left: 42%;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 700;
+    font-size: x-small;
+}
+footer .fbox{
+    position:absolute;
+    width: 90px;
+    height: 90px;
+    background: gray;
+    top: 40%;
+    left: 58%;
+
+
+}
+footer .fbox .b1{
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    background: #dfdbdb;
+}
+footer .fbox .b2{
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    background:  #6a6767;
+    left: 50%;
+}
+footer .fbox .b3{
+    position: absolute;
+    top: 50%;
+    width: 45px;
+    height: 45px;
+    background: #6a6767;
+}
+footer .fbox .b4{
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    background: #dfdbdb;
+    left: 50%;
+    top: 50%;
+}
+footer .fbox a#tw{
+    position: absolute;
+    z-index: 600;
+    color: black;
+    top: 15%;
+    left: 12.5%;
+}
+footer .fbox a#fb{
+    position: absolute;
+    z-index: 600;
+    color: black;
+    top: 15%;
+    left: 64.5%;
+}
+footer .fbox a#ig{
+    position: absolute;
+    z-index: 600;
+    color: black;
+    top: 15%;
+    left: 12.5%;
+    top: 65.5%;
+}
+footer .fbox a#yu{
+    position: absolute;
+    z-index: 600;
+    color: black;
+    top: 65.5%;
+    left: 64.5%;
+}
+footer .ubox{
+    position: absolute;
+    width: 100%;
+    height: 50px;
+    z-index: 7890;
+    background: rgb(169, 172, 169);
+    top: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 1px 1px 20px rgb(88, 87, 87);
+}
+/* footer .ubox pre span{
+    position: absolute;
+    top: 30%;
+    left: 18%;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    
+} */
+footer .ubox pre{
+    position: absolute;
+    top: 35%;
+    left: 25%;
+    font-size:x-small;
+    font-family: Arial, Helvetica, sans-serif;
+}
+footer select{
+    position: absolute;
+    text-align: center;
+    padding-right: 20px;
+}
+footer #count{
+    position: absolute;
+    width: 170px;
+    height: 30px;
+    left: 75%;
+    top: 25%;
+    background: #d9d4d4;
+    border-radius: 2px;
+   
+}
+footer img.im{
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    left: 78%;
+    top: 40%;
+}
+footer img.rrp{
+    position: absolute;
+    width: 95px;
+    height: 90px;
+    left: 82%;
+    top: 38%;
+}
+
