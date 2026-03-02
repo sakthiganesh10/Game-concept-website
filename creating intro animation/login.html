@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="style2.css">
+    </head>
+    <body>
+        <div class="bg">
+            <div class=firstslide></div>
+            
+            <div class="secondslide"></div>    
+            <div class="thirds"></div>
+            <div class="fourthslide"></div>
+            <div class="net">
+                <img src="ps4-removebg-preview.png" alt="">
+                <pre> <a href="#">Already have an Account?</a></pre>
+                
+            </div>
+            <div class="sign">
+                   <button>Sign up</button>
+                </div>
+            
+             <div class="lb">
+                <form id="signupForm">
+                <table>
+                    <tr>
+                        <!-- <td><label for="na">Name :</label></td>
+                        <td><input type="text" id="Na" placeholder="Enter your name"></td> -->
+                        <td><input type=" text" required id="fn" placeholder="First name"></i></td>
+                        <td><input type="text" required id="sn" placeholder="Second name"></td>
+                    </tr>
+                     <tr>
+                        <!-- <td><label for="nu">Number:</label></td>
+                        <td><input type="number" id="nu" placeholder="Enter your number"></td> -->
+                        <td><input type="text" required id="ep" placeholder="Email or Phone No" ></td>
+                    </tr>
+                     <tr>
+                        <!-- <td><label for="em">Email:</label></td>
+                        <td><input type="email" id="Em" placeholder="Enter your email"></td> -->
+                        <td><input type="password" required id="ps" placeholder="Create New Password"></td>
+                    </tr>
+                      <tr>
+                        <td><input type="checkbox" required id="cb"></td>
+                      </tr>
+                     <!-- <tr>
+                        <td><label for="pa">Password:</label></td>
+                        <td><input type="password" id="Pa" placeholder="Enter your password"></td>
+                    </tr> -->
+                    <tr>
+                        <td id="cc">
+                            <button type="submit" id="continuebtn">Continue</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td id="fb"> <button type="button">Facebook</button>
+                        </td>
+                    </tr>
+                </table>
+
+            </form>
+            <!-- <button>Login</button> -->
+             <div class="name">
+                <h1>Sign up</h1>
+                <h4>Or</h4>
+                <h5>Remember me</h5>
+                <h6>Need help?</h6>
+                <h3 id="mail"><i class="fa-solid fa-envelope"></i></h3>
+                 <h3 id="person2"><i class="fa-solid fa-person"></i></h3>
+                <h3 id="person"><i class="fa-solid fa-person"></i></h3>
+                <h3 id="pass"><i class="fa-solid fa-unlock"></i></i></h3>
+                <h3 id="eye"><i class="fa-solid fa-eye"></i></h3>
+                <h3 id="fc"><i class="fa-brands fa-facebook"></i></h3>
+                <pre>This page is protected by Google reCAPTCHA to
+ensure you're not a bot 
+                </pre>
+                <a href="learn more">Learn more.</a>
+                <img src="white_ps_logo-removebg-preview.png" alt="">
+                 
+             </div>
+             </div>
+        
+             
+            
+        
+        
+
+       
+    </div>
+
+   
+
+
+
+<script>
+document.getElementById("signupForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+
+  console.log("FORM SUBMITTED ✅");
+
+  const firstName = document.getElementById("fn").value;
+  const secondName = document.getElementById("sn").value;
+  const email = document.getElementById("ep").value;
+  const password = document.getElementById("ps").value;
+
+  const res = await fetch("http://localhost:5000/register", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      firstName,
+      secondName,
+      email,
+      password
+    })
+  });
+
+   const result = await res.json();
+
+  // 🔥 THIS LINE IS IMPORTANT
+  alert(JSON.stringify(result));
+
+  if (result.success === true) {
+    window.location.href = "signup-success.html";
+  }
+});
+</script>
+
+    
+
+
+
+    <script src="https://kit.fontawesome.com/4ab3f77f9d.js" crossorigin="anonymous"></script>
+    
+</body>
+</html>

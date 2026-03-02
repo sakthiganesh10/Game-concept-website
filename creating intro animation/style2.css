@@ -1,0 +1,420 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bg{
+    /* width: 100vw;
+    height: 100vh;
+    background:url(netflixbg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; */
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    /* background: linear-gradient(to right, black 0%, #000000 20%, #7b0000 60%, #ff0000 100%); */
+    background: url(playstation\ background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    
+    
+    
+    
+    
+}
+.firstslide{
+    position: relative;
+    color: black;
+    width: 145px;
+    height: 100vh;
+    filter: drop-shadow(10px 5px 5px black);
+    border-radius: 4px;
+    background: url(goy.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 50%;
+
+
+}
+.secondslide{
+    position: absolute;
+    left: 11.9%;
+    top: 6.5%;
+    width: 145px;
+    height:85vh;
+    border-radius: 4px;
+    filter: drop-shadow(10px 5px 5px black);
+    background: url(spiderman\ 2.jpg);
+    background-position: 50%;
+     background-size: cover;
+    background-repeat: no-repeat;
+    
+
+
+}
+.thirds{
+    position: absolute;
+    left: 23.9%;
+    top: 0%;
+    width: 140px;
+    height:100vh;
+    border-radius: 4px;
+    background:url(wukong.jpg);
+    filter: drop-shadow(10px 5px 5px black);
+    background-position:50%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    
+
+}
+.fourthslide{
+    position: absolute;
+    left:35.5%;
+    top: 6.5%;
+    width: 145px;
+    height:85vh;
+    border-radius: 2px;
+    background:url(gow.jpg );
+    filter: drop-shadow(10px 5px 5px black);
+    background-position: 50%;
+    background-size: cover;
+    background-repeat: no-repeat;
+ 
+}
+.net img{
+    position:absolute;
+    width: 370px;
+    height: 360px;
+    left: 8.9%;
+    top: 45.5%;
+    filter: drop-shadow(10px 10px 10px blue);
+    
+    
+    
+}
+.net pre{
+    position:absolute;
+    top:2.5%;
+    left:80%;
+    color:#ffffffb0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+    font-weight: lighter;
+    text-decoration: none;
+    
+}
+.net pre a{
+    position: absolute;
+    text-decoration: none;
+    color:rgba(0, 0, 255, 0.701);
+}
+.sign button{
+    position:absolute;
+    width: 65px;
+    height: 18px;
+    top:2.5%;
+    left:92.5%;
+    border-radius: 6px;
+    background:rgba(0, 0, 0, 0.639);
+    border: 1.5px solid rgba(255, 0, 0, 0.747);
+}
+.sign button a{
+    position: absolute;
+    top: 1%;
+    left: 12%;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.653);
+}
+   
+
+.lb{
+    position: relative;
+    top: 7%;
+    border-radius: 20px;
+    padding: 25px 25px;
+    width: 450px;
+    height: 500px;
+    background: rgba(47, 45, 46, 0.482);
+    backdrop-filter: blur(25px);
+    position: fixed;
+    
+    left: 55%;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+
+}
+/* input{
+    width: 225px;
+    height: 30px;
+    border-radius: 8px;
+    padding: 20px 20px
+}
+button{
+    position: absolute;
+    display: flex;
+    margin-top: 30%;
+} */
+ input{
+    position: relative;
+    width: 150px;
+    height: 35px;
+    background-color: rgba(23, 22, 22, 0.945);
+    caret-color: rgb(255, 34, 0);
+    color: azure;
+    text-decoration: none;
+    border: 10px black;
+    
+    
+}
+#fn{
+    position: absolute;
+    right: 53%;
+    top: 30%;
+}
+
+#sn{
+    position:absolute;
+    right: 60%;
+    left: 50%;
+    top:30%;
+}
+.lb table tr td #ep{
+    position: absolute;
+    width: 317px;
+    top: 40%;
+    right: 16%;
+}
+#ps{
+    position: absolute;
+    width: 317px;
+    top: 50%;
+    right: 16%;
+}
+#cb{
+    position: absolute;
+    width: 15px;
+    top: 67%;
+    left:13.5%;
+    
+    accent-color: red;
+    appearance:auto;
+    border: 2px solid black;
+    
+    
+}
+#cc{
+    position: absolute;
+    width: 600px;
+    top: 60%;
+    text-decoration: none;
+}
+#cc button{
+    position: absolute;
+    width: 317px;
+    height: 35px;
+    right: 74.5%;
+    background:linear-gradient(to right,rgb(35, 34, 34),rgb(3, 15, 255));
+    color: rgb(249, 247, 247) ;
+    border: 10px black;
+    border-radius: 8px;
+    text-decoration: none;
+
+}
+#cc button a{
+    position: absolute;
+    text-decoration: none;
+    left: 40%;
+    top:35%;
+    color: aliceblue;
+}
+
+#fb button{
+    position: absolute;
+    width: 317px;
+    height:35px ;
+    top: 79%;
+    left: 13.5%;
+    background-color: white;
+    color: black;
+    font-family:Arial, Helvetica, sans-serif;
+    border: 10px black;
+    border-radius: 8px;
+
+    font-size: small;
+   
+}
+#fb button a{
+    position:absolute;
+    text-decoration: none;
+    color: black;
+    top:28.5%;
+    left:40%
+}
+
+
+.name h1{
+    position: absolute;
+    top: 20%;
+    left: 13.8%;
+    font-weight: 300;
+    font-size: x-large;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+.name h4{
+    position: absolute;
+    top: 73.5%;
+    left: 46.5%;
+    color: white;
+    font-weight: 100;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.name h5{
+    position: absolute;
+    top: 69.5%;
+    left: 18%;
+    font-size:x-small;
+    font-family:Arial, Helvetica, sans-serif;
+    color: #ffffffad;
+}
+.name h6{
+    position: absolute;
+    top: 69.5%;
+    left: 70%;
+    font-size:x-small;
+    font-family:Arial, Helvetica, sans-serif;
+    color:#ffffffad;
+}
+.name #person{
+    position: absolute;
+    top: 32%;
+    left: 16.5%;
+    color: #ffffff31;
+    font-weight: 100;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.name #person2{
+    position: absolute;
+    top: 32%;
+    left: 52.5%;
+    color: #ffffff31;
+    font-weight: 100;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.name #mail{
+    position: absolute;
+    top: 42%;
+    left: 16.5%;
+    color: #ffffff31;
+    font-weight: 100;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+.name #fc{
+    position: absolute;
+    top: 81.0%;
+    left: 37.5%;
+    color:#0414fae2;
+    font-weight: 100;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+.name #pass{
+    position: absolute;
+    top: 52%;
+    left: 16.5%;
+    color:#ffffff31;
+    font-weight: 100;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.name #eye{
+    position: absolute;
+    top: 52%;
+    left: 79.5%;
+    color:#ffffff31;
+    font-weight: 100;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.name pre{
+    position: absolute;
+    top: 88%;
+    left: 14%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:x-small;
+    color:#ffffffad;
+
+
+}
+.name a{
+    position: absolute;
+    top: 90.5%;
+    left: 37.5%;
+    font-size: x-small;
+    text-decoration: none;
+
+}
+.name img{
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    top: 2%;
+    left: 11.5%;
+     filter: drop-shadow(0px 0px 5px blue);
+}
+
+::placeholder{
+    padding-left: 37px;
+
+}
+.firstslide:hover{
+    transform: scale(1.05);
+}
+
+.secondslide:hover{
+    transform: scale(1.05);
+}
+.thirds:hover{
+    transform: scale(1.05);
+}
+.fourthslide:hover{
+    transform: scale(1.05);
+}
+/* FORCE button clickable */
+#continueBtn {
+  position: absolute;
+  z-index: 99999;
+  pointer-events: auto;
+}
+
+/* disable overlay clicks */
+.name,
+.name * {
+  pointer-events: none;
+}
+
+/* ensure form container above */
+.lb {
+  position: absolute;
+  z-index: 1000;
+}
+
+
